@@ -46,6 +46,8 @@ h1, h2, h3, p { margin-top: 0; }
 h1, h2, h3 { letter-spacing: -.055em; }
 h1 { max-width: 720px; margin: 24px 0 26px; font-size: clamp(3.5rem, 8vw, 7.5rem); font-weight: 800; line-height: .94; }
 h1 em, h2 em { color: var(--purple); font-style: normal; }
+.home-hero .hero-copy h1 { color: #14283D; }
+.home-page .home-hero .hero-copy h1 em { background: linear-gradient(90deg, #147A9E 0%, #236B86 100%); background-clip: text; -webkit-background-clip: text; color: transparent; }
 .hero-lead { max-width: 620px; color: var(--muted); font-size: 18px; line-height: 1.75; }
 .hero-actions { display: flex; align-items: center; gap: 28px; margin-top: 34px; }
 .button { padding: 14px 21px; }
